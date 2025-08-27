@@ -22,6 +22,7 @@ public class ArticlesServiceImpl implements ArticlesService {
 
 
     private final ArticlesRepository articlesRepository;
+
     @Override
     @Transactional
     public List<ResponseDto> getAll(){
